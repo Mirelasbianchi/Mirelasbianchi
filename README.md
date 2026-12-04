@@ -80,6 +80,15 @@ I'm a Software Engineering student at **[Inteli](https://www.inteli.edu.br/)**, 
 
 ---
 
+## Open source contributions
+
+| Project | Contribution | Status |
+|---|---|---|
+| **[Base dos Dados](https://github.com/basedosdados/sdk)** | [`read_table_with_labels`](https://github.com/basedosdados/sdk/pull/1795) for the Python SDK: loads a table with coded values replaced by the labels from the dataset dictionary, with offline tests. | PR open |
+| **[Querido Diário](https://github.com/okfn-brasil/querido-diario)** | [Root-cause analysis](https://github.com/okfn-brasil/querido-diario/issues/1545) of Porto Alegre gazettes that failed text extraction: the scraped files were HTML pages instead of PDFs, after the city moved its gazette to a new site and API. | Diagnosis |
+
+---
+
 ## Tech stack
 
 **AI:** Python · LLM agents · Tool calling · Prompt engineering · Pandas · NumPy
