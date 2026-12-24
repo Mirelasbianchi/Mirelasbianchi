@@ -98,6 +98,16 @@ I'm a Software Engineering student at **[Inteli](https://www.inteli.edu.br/)**, 
 
 **Other:** Rust · C++ · ESP32 · MQTT
 
+### Languages in my projects
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="languages_dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="languages_light.svg">
+  <img alt="Languages used across my public projects, with the share of code and number of projects for each" src="languages_dark.svg" width="100%">
+</picture>
+</p>
+
 ---
 
 ## Achievements
