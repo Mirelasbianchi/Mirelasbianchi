@@ -10,7 +10,10 @@ from collections import Counter
 from html import escape
 
 USER = "Mirelasbianchi"
-SKIP = {"Projeto-peixinho"}  # includes a full copy of Phaser (7.5 MB)
+SKIP = {
+    USER,  # this profile repository
+    "Projeto-peixinho",  # includes a full copy of Phaser (7.5 MB)
+}
 TOP = 9
 
 COLORS = {
