@@ -50,7 +50,6 @@ I'm a Software Engineering student at **[Inteli](https://www.inteli.edu.br/)**, 
 
 | Project | Description | Stack |
 |---|---|---|
-| **[CRM AI Agent](https://github.com/Mirelasbianchi/twenty_crm)** | LLM agent that creates and searches companies, contacts, deals, notes and projects in the Twenty CRM through natural language, using tool calling with JSON Schema. | LLM agents · Tool calling · JSON Schema |
 | **e-Cidade Modernization** · Inteli × DBSeller | Architecture proposal for e-Cidade, the open-source municipal management system used by around 300 Brazilian cities: moving long-running routines out of the request cycle with queues and async processing while preserving transactional integrity. | PHP · Laravel · Queues · Software architecture |
 | **[OPEN](https://github.com/Mirelasbianchi/open)** | Concept for a visual debugger and transaction profiler for Solana (flame graphs, CPI call tree, state diff). | Next.js · Node.js · Rust |
 | **[W1 GO](https://github.com/Mirelasbianchi/W1GO)** · W1 Consultoria × Poli Júnior hackathon | Web app for consultants and clients to track holding creation and asset management in real time. | JavaScript |
