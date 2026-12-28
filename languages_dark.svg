@@ -3,65 +3,65 @@
 <text x="40" y="42" font-size="18" font-weight="bold" fill="#ff7ac6">languages@projects</text>
 <text x="1030" y="42" text-anchor="end" fill="#8f84a8">25 projects, share of code</text>
 <clipPath id="bar"><rect x="40" y="62" width="990" height="16" rx="8"/></clipPath><g clip-path="url(#bar)">
-<rect x="40.00" y="62" width="467.56" height="16" fill="#f1e05a"/>
-<rect x="507.06" y="62" width="158.38" height="16" fill="#3572A5"/>
-<rect x="664.94" y="62" width="140.57" height="16" fill="#e34c26"/>
-<rect x="805.01" y="62" width="90.02" height="16" fill="#8a5cd6"/>
-<rect x="894.53" y="62" width="44.83" height="16" fill="#ff5a03"/>
-<rect x="938.85" y="62" width="32.99" height="16" fill="#844FBA"/>
-<rect x="971.34" y="62" width="28.38" height="16" fill="#a91e50"/>
-<rect x="999.22" y="62" width="14.41" height="16" fill="#3178c6"/>
-<rect x="1013.13" y="62" width="11.77" height="16" fill="#f34b7d"/>
-<rect x="1024.40" y="62" width="6.10" height="16" fill="#8b8499"/>
+<rect x="40.00" y="62" width="472.18" height="16" fill="#f1e05a"/>
+<rect x="511.68" y="62" width="156.25" height="16" fill="#3572A5"/>
+<rect x="667.43" y="62" width="139.77" height="16" fill="#e34c26"/>
+<rect x="806.70" y="62" width="90.16" height="16" fill="#8a5cd6"/>
+<rect x="896.35" y="62" width="44.23" height="16" fill="#ff5a03"/>
+<rect x="940.08" y="62" width="32.55" height="16" fill="#844FBA"/>
+<rect x="972.13" y="62" width="28.00" height="16" fill="#a91e50"/>
+<rect x="999.63" y="62" width="14.23" height="16" fill="#3178c6"/>
+<rect x="1013.36" y="62" width="11.62" height="16" fill="#f34b7d"/>
+<rect x="1024.48" y="62" width="6.02" height="16" fill="#8b8499"/>
 </g>
 <circle cx="46" cy="113" r="6" fill="#f1e05a"/>
 <text x="62" y="118" fill="#c3a6ff">JavaScript</text>
-<text x="515" y="118" text-anchor="end" fill="#8f84a8">10 projects  <tspan fill="#ff7ac6" font-weight="bold">47.2%</tspan></text>
+<text x="515" y="118" text-anchor="end" fill="#8f84a8">10 projects  <tspan fill="#ff7ac6" font-weight="bold">47.6%</tspan></text>
 <rect x="40" y="128" width="475" height="5" rx="2.5" fill="#2a2438"/>
 <rect x="40" y="128" width="475.0" height="5" rx="2.5" fill="#f1e05a"/>
 <circle cx="46" cy="159" r="6" fill="#3572A5"/>
 <text x="62" y="164" fill="#c3a6ff">Python</text>
-<text x="515" y="164" text-anchor="end" fill="#8f84a8">9 projects  <tspan fill="#ff7ac6" font-weight="bold">15.9%</tspan></text>
+<text x="515" y="164" text-anchor="end" fill="#8f84a8">9 projects  <tspan fill="#ff7ac6" font-weight="bold">15.7%</tspan></text>
 <rect x="40" y="174" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="40" y="174" width="160.6" height="5" rx="2.5" fill="#3572A5"/>
+<rect x="40" y="174" width="156.8" height="5" rx="2.5" fill="#3572A5"/>
 <circle cx="46" cy="205" r="6" fill="#e34c26"/>
 <text x="62" y="210" fill="#c3a6ff">HTML</text>
 <text x="515" y="210" text-anchor="end" fill="#8f84a8">12 projects  <tspan fill="#ff7ac6" font-weight="bold">14.1%</tspan></text>
 <rect x="40" y="220" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="40" y="220" width="142.4" height="5" rx="2.5" fill="#e34c26"/>
+<rect x="40" y="220" width="140.2" height="5" rx="2.5" fill="#e34c26"/>
 <circle cx="46" cy="251" r="6" fill="#8a5cd6"/>
 <text x="62" y="256" fill="#c3a6ff">CSS</text>
-<text x="515" y="256" text-anchor="end" fill="#8f84a8">8 projects  <tspan fill="#ff7ac6" font-weight="bold">9.0%</tspan></text>
+<text x="515" y="256" text-anchor="end" fill="#8f84a8">8 projects  <tspan fill="#ff7ac6" font-weight="bold">9.1%</tspan></text>
 <rect x="40" y="266" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="40" y="266" width="91.0" height="5" rx="2.5" fill="#8a5cd6"/>
+<rect x="40" y="266" width="90.3" height="5" rx="2.5" fill="#8a5cd6"/>
 <circle cx="46" cy="297" r="6" fill="#ff5a03"/>
 <text x="62" y="302" fill="#c3a6ff">Astro</text>
-<text x="515" y="302" text-anchor="end" fill="#8f84a8">1 project  <tspan fill="#ff7ac6" font-weight="bold">4.5%</tspan></text>
+<text x="515" y="302" text-anchor="end" fill="#8f84a8">1 project  <tspan fill="#ff7ac6" font-weight="bold">4.4%</tspan></text>
 <rect x="40" y="312" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="40" y="312" width="45.1" height="5" rx="2.5" fill="#ff5a03"/>
+<rect x="40" y="312" width="44.0" height="5" rx="2.5" fill="#ff5a03"/>
 <circle cx="561" cy="113" r="6" fill="#844FBA"/>
 <text x="577" y="118" fill="#c3a6ff">Terraform (HCL)</text>
-<text x="1030" y="118" text-anchor="end" fill="#8f84a8">3 projects  <tspan fill="#ff7ac6" font-weight="bold">3.3%</tspan></text>
+<text x="1030" y="118" text-anchor="end" fill="#8f84a8">3 projects  <tspan fill="#ff7ac6" font-weight="bold">3.2%</tspan></text>
 <rect x="555" y="128" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="555" y="128" width="33.0" height="5" rx="2.5" fill="#844FBA"/>
+<rect x="555" y="128" width="32.3" height="5" rx="2.5" fill="#844FBA"/>
 <circle cx="561" cy="159" r="6" fill="#a91e50"/>
 <text x="577" y="164" fill="#c3a6ff">EJS</text>
 <text x="1030" y="164" text-anchor="end" fill="#8f84a8">2 projects  <tspan fill="#ff7ac6" font-weight="bold">2.8%</tspan></text>
 <rect x="555" y="174" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="555" y="174" width="28.3" height="5" rx="2.5" fill="#a91e50"/>
+<rect x="555" y="174" width="27.7" height="5" rx="2.5" fill="#a91e50"/>
 <circle cx="561" cy="205" r="6" fill="#3178c6"/>
 <text x="577" y="210" fill="#c3a6ff">TypeScript</text>
 <text x="1030" y="210" text-anchor="end" fill="#8f84a8">1 project  <tspan fill="#ff7ac6" font-weight="bold">1.4%</tspan></text>
 <rect x="555" y="220" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="555" y="220" width="14.2" height="5" rx="2.5" fill="#3178c6"/>
+<rect x="555" y="220" width="13.8" height="5" rx="2.5" fill="#3178c6"/>
 <circle cx="561" cy="251" r="6" fill="#f34b7d"/>
 <text x="577" y="256" fill="#c3a6ff">C++</text>
 <text x="1030" y="256" text-anchor="end" fill="#8f84a8">2 projects  <tspan fill="#ff7ac6" font-weight="bold">1.1%</tspan></text>
 <rect x="555" y="266" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="555" y="266" width="11.5" height="5" rx="2.5" fill="#f34b7d"/>
+<rect x="555" y="266" width="11.2" height="5" rx="2.5" fill="#f34b7d"/>
 <circle cx="561" cy="297" r="6" fill="#8b8499"/>
 <text x="577" y="302" fill="#c3a6ff">Other</text>
 <text x="1030" y="302" text-anchor="end" fill="#8f84a8">4 projects  <tspan fill="#ff7ac6" font-weight="bold">0.6%</tspan></text>
 <rect x="555" y="312" width="475" height="5" rx="2.5" fill="#2a2438"/>
-<rect x="555" y="312" width="5.7" height="5" rx="2.5" fill="#8b8499"/>
+<rect x="555" y="312" width="5.6" height="5" rx="2.5" fill="#8b8499"/>
 </svg>
